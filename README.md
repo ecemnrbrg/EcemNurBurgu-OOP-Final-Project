@@ -13,6 +13,15 @@ Fruit Rush is a small top-down 3D collecting game made only with basic shapes. Y
 - **increases it** = `FruitPickup` (apples, oranges and grapes)
 - **data class** = `Collectible(name, points)` – a normal C# class, every fruit creates one with `new` in `FruitPickup.Start()`
 
+## Step 2 – Inheritance
+
+- **base class** = `FieldItem : MonoBehaviour` – everything the farmer can touch. The touch code (`OnTriggerEnter`, `GetComponent`, `Destroy`) is written only here, one time.
+- **virtual method** = `protected virtual void Apply(PlayerController player)` – writes a log; the child classes override it
+- **child class 1** = `FruitPickup : FieldItem` – overrides `Apply`: more energy + points
+- **child class 2** = `Obstacle : FieldItem` – overrides `Apply`: less energy
+- **protected** = `energyAmount` in `FieldItem`, because both child classes use it
+- **base.Apply()** = both child classes call it first, then add their own effect
+
 ## How to play
 
 Open `Assets/Scenes/Game.unity` and press **Play**. Move with **W A S D**.
