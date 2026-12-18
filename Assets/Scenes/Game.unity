@@ -1775,9 +1775,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Apple
   points: 10
-  energyAmount: 25
 --- !u!1 &1075
 GameObject:
   m_ObjectHideFlags: 0
@@ -1903,9 +1904,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Orange
   points: 20
-  energyAmount: 25
 --- !u!1 &1081
 GameObject:
   m_ObjectHideFlags: 0
@@ -2031,9 +2033,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Grape
   points: 30
-  energyAmount: 25
 --- !u!1 &1087
 GameObject:
   m_ObjectHideFlags: 0
@@ -2159,9 +2162,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Apple
   points: 10
-  energyAmount: 25
 --- !u!1 &1093
 GameObject:
   m_ObjectHideFlags: 0
@@ -2287,9 +2291,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Orange
   points: 20
-  energyAmount: 25
 --- !u!1 &1099
 GameObject:
   m_ObjectHideFlags: 0
@@ -2415,9 +2420,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Grape
   points: 30
-  energyAmount: 25
 --- !u!1 &1105
 GameObject:
   m_ObjectHideFlags: 0
@@ -2543,9 +2549,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Apple
   points: 10
-  energyAmount: 25
 --- !u!1 &1111
 GameObject:
   m_ObjectHideFlags: 0
@@ -2671,9 +2678,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ebed78d3d147b68f4aea86084be126, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyAmount: 25
+  destroyOnTouch: 1
   fruitName: Orange
   points: 20
-  energyAmount: 25
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
