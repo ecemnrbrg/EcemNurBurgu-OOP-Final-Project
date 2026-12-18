@@ -974,7 +974,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1037
 GameObject:
   m_ObjectHideFlags: 0
@@ -1100,7 +1101,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1043
 GameObject:
   m_ObjectHideFlags: 0
@@ -1226,7 +1228,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1049
 GameObject:
   m_ObjectHideFlags: 0
@@ -1352,7 +1355,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1055
 GameObject:
   m_ObjectHideFlags: 0
@@ -1478,7 +1482,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1061
 GameObject:
   m_ObjectHideFlags: 0
@@ -1604,7 +1609,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10941480a51148deb709d6a1f161f5c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 20
+  energyAmount: 20
+  destroyOnTouch: 0
 --- !u!1 &1067
 GameObject:
   m_ObjectHideFlags: 0
