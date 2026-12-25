@@ -350,6 +350,7 @@ GameObject:
   - component: {fileID: 1013}
   - component: {fileID: 1014}
   - component: {fileID: 1015}
+  - component: {fileID: 1158}
   m_Layer: 0
   m_Name: Farmer
   m_TagString: Untagged
@@ -495,6 +496,37 @@ MonoBehaviour:
   moveSpeed: 6
   maxEnergy: 100
   energyLossPerSecond: 2
+--- !u!114 &1158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16cad04492cc4f30ac456b8011ff40f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  radius: 4
+  items:
+  - {fileID: 1036}
+  - {fileID: 1042}
+  - {fileID: 1048}
+  - {fileID: 1054}
+  - {fileID: 1060}
+  - {fileID: 1066}
+  - {fileID: 1074}
+  - {fileID: 1080}
+  - {fileID: 1086}
+  - {fileID: 1092}
+  - {fileID: 1098}
+  - {fileID: 1104}
+  - {fileID: 1110}
+  - {fileID: 1116}
+  - {fileID: 1122}
+  - {fileID: 1134}
+  - {fileID: 1146}
 --- !u!1 &1016
 GameObject:
   m_ObjectHideFlags: 0
