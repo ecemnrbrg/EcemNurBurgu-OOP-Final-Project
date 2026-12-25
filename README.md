@@ -3,25 +3,28 @@
 **Name:** Ecem Nur Burgu · **Student No:** 240404055 · **GitHub:** [ecemnrbrg](https://github.com/ecemnrbrg)
 **Unity version:** 6000.6.7f1
 
-Fruit Rush is a small top-down 3D collecting game made only with basic shapes. You move a little farmer with W A S D, but the farmer's energy goes down every second and the rocks take a big part of it. Collect apples, oranges and grapes to get energy and points – when the energy is 0, the game is over.
+## The game
 
-## Roles
-
-- **main character** = `PlayerController` – the farmer that the player moves with W A S D
-- **protected value** = `Energy` – a property with a guard (never below 0, never above the max energy) + `HasEnergy` (calculated, get only)
-- **decreases it** = `Obstacle` (the rocks) and time (energy goes down every second)
-- **increases it** = `FruitPickup` (apples, oranges and grapes)
-- **data class** = `Collectible(name, points)` – a normal C# class, every fruit creates one with `new` in `FruitPickup.Start()`
-
-## Step 2 – Inheritance
-
-- **base class** = `FieldItem : MonoBehaviour` – everything the farmer can touch. The touch code (`OnTriggerEnter`, `GetComponent`, `Destroy`) is written only here, one time.
-- **virtual method** = `protected virtual void Apply(PlayerController player)` – writes a log; the child classes override it
-- **child class 1** = `FruitPickup : FieldItem` – overrides `Apply`: more energy + points
-- **child class 2** = `Obstacle : FieldItem` – overrides `Apply`: less energy
-- **protected** = `energyAmount` in `FieldItem`, because both child classes use it
-- **base.Apply()** = both child classes call it first, then add their own effect
+Fruit Rush is a small top-down 3D collecting game made only with basic shapes. You move a little farmer with **W A S D**. The farmer's energy goes down every second, rocks take energy and mushrooms take half of it. Collect apples, oranges and grapes to get energy and points. Press **SPACE** to use the magnet: it collects everything near you – the fruits, but also the rocks and the mushrooms! When the energy is 0, the game is over.
 
 ## How to play
 
-Open `Assets/Scenes/Game.unity` and press **Play**. Move with **W A S D**.
+Open `Assets/Scenes/Game.unity` and press **Play**. Move with **W A S D**, use the magnet with **SPACE**.
+
+## OOP map
+
+| # | Checklist item | File / class | Concept from class |
+|---|---|---|---|
+| 1 | All fields private, protected or `[SerializeField] private` | every script in `Assets/Scripts` | encapsulation |
+| 1 | Protected field | `FieldItem.cs` → `energyAmount` (the child classes use it) | protected |
+| 1 | Property with a guard (1) | `PlayerController.cs` → `Energy`: never below 0, never above `maxEnergy` | property, guard in the setter |
+| 1 | Property with a guard (2) | `PlayerController.cs` → `Score`: never below 0 | property, guard in the setter |
+| 1 | Calculated property | `PlayerController.cs` → `HasEnergy` (get only) | calculated / read-only property |
+| 2 | Normal C# class with a constructor with parameters | `Collectible.cs` → `Collectible(string name, int points)`, created with `new` in `FruitPickup.Start()` | class, object, constructor, `this` |
+| 3 | Base class | `FieldItem.cs` → `FieldItem`: the touch code (`OnTriggerEnter`, `GetComponent`, `Destroy`) is written only here | inheritance, base class |
+| 3 | 3 child classes | `FruitPickup.cs` → `FruitPickup`, `Obstacle.cs` → `Obstacle`, `Mushroom.cs` → `Mushroom` | inheritance, child class |
+| 4 | Virtual / override method | `FieldItem.Apply()` is `virtual`; every child `override`s it and calls `base.Apply()` | polymorphism, virtual, override, base |
+| 4 | Called through an array of the base type | `Magnet.cs` → `FieldItem[] items`; `foreach` calls `item.Apply(player)` on every item near the farmer | polymorphism through an array |
+| 5 | Abstract base class with an abstract method | `FieldItem` is `abstract`; `public abstract string GetDescription()` must be written in every child | abstract class, abstract method |
+| 5 | Interface used in 2 classes | `IDescribable.cs` → used by `Collectible` and `FieldItem` (so also by its children) | interface |
+| 6 | At least 6 classes, no class does everything | 8 classes + 1 interface: `PlayerController` (movement, energy, score), `GameUI` (text on the screen), `Magnet` (the magnet), `FieldItem`, `FruitPickup`, `Obstacle`, `Mushroom`, `Collectible` | one job for each class |
