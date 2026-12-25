@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class FieldItem : MonoBehaviour
+public abstract class FieldItem : MonoBehaviour, IDescribable
 {
     [SerializeField] protected float energyAmount = 20f;
 
@@ -13,16 +13,18 @@ public class FieldItem : MonoBehaviour
         if (player != null)
         {
             Apply(player);
-
-            if (destroyOnTouch)
-            {
-                Destroy(gameObject);
-            }
         }
     }
 
-    protected virtual void Apply(PlayerController player)
+    public virtual void Apply(PlayerController player)
     {
-        Debug.Log($"The farmer touched {gameObject.name}");
+        Debug.Log(GetDescription());
+
+        if (destroyOnTouch)
+        {
+            Destroy(gameObject);
+        }
     }
+
+    public abstract string GetDescription();
 }

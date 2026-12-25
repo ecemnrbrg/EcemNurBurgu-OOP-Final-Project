@@ -12,10 +12,15 @@ public class FruitPickup : FieldItem
         fruit = new Collectible(fruitName, points);
     }
 
-    protected override void Apply(PlayerController player)
+    public override void Apply(PlayerController player)
     {
         base.Apply(player);
         player.Energy += energyAmount;
         player.Score += fruit.Points;
+    }
+
+    public override string GetDescription()
+    {
+        return $"{fruit.GetDescription()}: +{energyAmount} energy";
     }
 }
