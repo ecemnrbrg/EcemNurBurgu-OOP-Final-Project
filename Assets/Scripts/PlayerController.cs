@@ -5,10 +5,13 @@ public class PlayerController : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 6f;
     [SerializeField] private float maxEnergy = 100f;
-    [SerializeField] private float energyLossPerSecond = 2f;
+    [SerializeField] private float energyLossPerSecond = 3f;
+    [SerializeField] private int basketSize = 4;
 
     private float energy;
     private int score;
+    private FruitBasket basket;
+    private CharacterController controller;
 
     public float Energy
     {
@@ -51,6 +54,11 @@ public class PlayerController : MonoBehaviour
         get { return maxEnergy; }
     }
 
+    public FruitBasket Basket
+    {
+        get { return basket; }
+    }
+
     public bool HasEnergy
     {
         get { return energy > 0f; }
@@ -60,6 +68,8 @@ public class PlayerController : MonoBehaviour
     {
         Energy = maxEnergy;
         Score = 0;
+        basket = new FruitBasket(basketSize);
+        controller = GetComponent<CharacterController>();
     }
 
     private void Update()
@@ -76,7 +86,7 @@ public class PlayerController : MonoBehaviour
         if (Keyboard.current.aKey.isPressed) { direction.x = -1f; }
         if (Keyboard.current.dKey.isPressed) { direction.x = 1f; }
 
-        transform.Translate(direction * moveSpeed * Time.deltaTime);
+        controller.Move(direction * moveSpeed * Time.deltaTime);
 
         Energy -= energyLossPerSecond * Time.deltaTime;
     }

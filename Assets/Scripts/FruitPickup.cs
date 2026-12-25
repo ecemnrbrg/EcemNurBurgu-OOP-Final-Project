@@ -14,13 +14,17 @@ public class FruitPickup : FieldItem
 
     public override void Apply(PlayerController player)
     {
+        if (player.Basket.IsFull)
+        {
+            return;
+        }
+
         base.Apply(player);
-        player.Energy += energyAmount;
-        player.Score += fruit.Points;
+        player.Basket.Add(fruit);
     }
 
     public override string GetDescription()
     {
-        return $"{fruit.GetDescription()}: +{energyAmount} energy";
+        return $"{fruit.GetDescription()}: in the basket";
     }
 }

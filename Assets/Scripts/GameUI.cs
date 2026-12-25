@@ -3,6 +3,7 @@ using UnityEngine;
 public class GameUI : MonoBehaviour
 {
     [SerializeField] private PlayerController player;
+    [SerializeField] private int fruitGoal = 12;
     [SerializeField] private Color panelColor = new Color(1f, 0.95f, 0.97f);
     [SerializeField] private Color barColor = new Color(1f, 0.55f, 0.72f);
     [SerializeField] private Color textColor = new Color(0.42f, 0.28f, 0.48f);
@@ -11,19 +12,33 @@ public class GameUI : MonoBehaviour
     {
         float energyPercent = player.Energy / player.MaxEnergy;
 
-        DrawBox(new Rect(20, 20, 340, 160), panelColor);
+        DrawBox(new Rect(20, 20, 340, 232), panelColor);
         DrawText(new Rect(40, 30, 300, 36), $"Energy: {Mathf.CeilToInt(player.Energy)} / {player.MaxEnergy}");
         DrawBox(new Rect(40, 70, 300, 20), Color.white);
         DrawBox(new Rect(40, 70, 300 * energyPercent, 20), barColor);
         DrawText(new Rect(40, 98, 300, 36), $"Score: {player.Score}");
-        DrawText(new Rect(40, 134, 300, 36), "SPACE = magnet");
+        DrawText(new Rect(40, 134, 300, 36), player.Basket.GetDescription());
+        DrawText(new Rect(40, 170, 300, 36), $"Delivered: {player.Basket.Delivered} / {fruitGoal}");
+        DrawText(new Rect(40, 206, 300, 36), "SPACE = magnet");
 
-        if (!player.HasEnergy)
+        if (player.Basket.Delivered >= fruitGoal)
         {
-            DrawBox(new Rect(Screen.width / 2 - 170, Screen.height / 2 - 60, 340, 120), panelColor);
-            DrawText(new Rect(Screen.width / 2 - 140, Screen.height / 2 - 42, 300, 36), "Game over!");
-            DrawText(new Rect(Screen.width / 2 - 140, Screen.height / 2 + 2, 300, 36), $"Final score: {player.Score}");
+            DrawResult("You win!");
         }
+        else if (!player.HasEnergy)
+        {
+            DrawResult("Game over!");
+        }
+    }
+
+    private void DrawResult(string title)
+    {
+        float x = Screen.width / 2 - 170;
+        float y = Screen.height / 2 - 60;
+
+        DrawBox(new Rect(x, y, 340, 120), panelColor);
+        DrawText(new Rect(x + 30, y + 18, 300, 36), title);
+        DrawText(new Rect(x + 30, y + 62, 300, 36), $"Final score: {player.Score}");
     }
 
     private void DrawBox(Rect area, Color color)
