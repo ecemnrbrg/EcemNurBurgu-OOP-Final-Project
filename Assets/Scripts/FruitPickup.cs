@@ -21,6 +21,7 @@ public class FruitPickup : FieldItem
         }
 
         base.Apply(player);
+        player.Energy += energyAmount;
         player.Basket.Add(fruit);
         gameObject.SetActive(false);
         Invoke(nameof(Regrow), regrowTime);
@@ -33,6 +34,6 @@ public class FruitPickup : FieldItem
 
     public override string GetDescription()
     {
-        return $"{fruit.GetDescription()}: in the basket";
+        return $"{fruit.GetDescription()}: +{energyAmount} energy";
     }
 }

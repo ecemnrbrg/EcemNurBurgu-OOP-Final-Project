@@ -92,4 +92,19 @@ public class PlayerController : MonoBehaviour
         energyLossPerSecond += lossGrowth * Time.deltaTime;
         Energy -= energyLossPerSecond * Time.deltaTime;
     }
+
+    public void UpgradeSpeed()
+    {
+        moveSpeed += 2f;
+    }
+
+    public void UpgradeBasket()
+    {
+        basket.AddSpace(2);
+    }
+
+    public void UpgradeEnergy()
+    {
+        maxEnergy += 30f;
+    }
 }

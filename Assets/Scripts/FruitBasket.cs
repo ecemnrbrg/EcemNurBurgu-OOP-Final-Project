@@ -26,6 +26,11 @@ public class FruitBasket : IDescribable
         fruits.Add(fruit);
     }
 
+    public void AddSpace(int amount)
+    {
+        capacity += amount;
+    }
+
     public int CountOf(string fruitName)
     {
         int count = 0;
