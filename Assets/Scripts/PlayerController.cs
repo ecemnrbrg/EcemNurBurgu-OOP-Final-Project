@@ -8,7 +8,6 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float energyLossPerSecond = 2f;
 
     private float energy;
-
     private int score;
 
     public float Energy
@@ -31,6 +30,22 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public int Score
+    {
+        get { return score; }
+        set
+        {
+            if (value < 0)
+            {
+                score = 0;
+            }
+            else
+            {
+                score = value;
+            }
+        }
+    }
+
     public bool HasEnergy
     {
         get { return energy > 0f; }
@@ -39,7 +54,7 @@ public class PlayerController : MonoBehaviour
     private void Start()
     {
         Energy = maxEnergy;
-        score = 0;
+        Score = 0;
     }
 
     private void Update()
@@ -59,11 +74,6 @@ public class PlayerController : MonoBehaviour
         transform.Translate(direction * moveSpeed * Time.deltaTime);
 
         Energy -= energyLossPerSecond * Time.deltaTime;
-    }
-
-    public void AddPoints(int points)
-    {
-        score += points;
     }
 
     private void OnGUI()

@@ -16,6 +16,6 @@ public class FruitPickup : FieldItem
     {
         base.Apply(player);
         player.Energy += energyAmount;
-        player.AddPoints(fruit.Points);
+        player.Score += fruit.Points;
     }
 }
