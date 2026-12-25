@@ -46,6 +46,11 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public float MaxEnergy
+    {
+        get { return maxEnergy; }
+    }
+
     public bool HasEnergy
     {
         get { return energy > 0f; }
@@ -74,17 +79,5 @@ public class PlayerController : MonoBehaviour
         transform.Translate(direction * moveSpeed * Time.deltaTime);
 
         Energy -= energyLossPerSecond * Time.deltaTime;
-    }
-
-    private void OnGUI()
-    {
-        GUI.skin.label.fontSize = 28;
-        GUI.Label(new Rect(20, 20, 600, 40), $"Energy: {Mathf.CeilToInt(Energy)} / {maxEnergy}");
-        GUI.Label(new Rect(20, 60, 600, 40), $"Score: {score}");
-
-        if (!HasEnergy)
-        {
-            GUI.Label(new Rect(20, 100, 800, 40), $"No energy left. Game over! Final score: {score}");
-        }
     }
 }
