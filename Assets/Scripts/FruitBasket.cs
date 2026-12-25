@@ -4,23 +4,16 @@ public class FruitBasket : IDescribable
 {
     private List<Collectible> fruits;
     private int capacity;
-    private int delivered;
 
     public FruitBasket(int capacity)
     {
         this.capacity = capacity;
         fruits = new List<Collectible>();
-        delivered = 0;
     }
 
     public int Count
     {
         get { return fruits.Count; }
-    }
-
-    public int Delivered
-    {
-        get { return delivered; }
     }
 
     public bool IsFull
@@ -33,6 +26,21 @@ public class FruitBasket : IDescribable
         fruits.Add(fruit);
     }
 
+    public int CountOf(string fruitName)
+    {
+        int count = 0;
+
+        foreach (Collectible fruit in fruits)
+        {
+            if (fruit.Name == fruitName)
+            {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
     public int Empty()
     {
         int totalPoints = 0;
@@ -42,7 +50,6 @@ public class FruitBasket : IDescribable
             totalPoints += fruit.Points;
         }
 
-        delivered += fruits.Count;
         fruits.Clear();
         return totalPoints;
     }

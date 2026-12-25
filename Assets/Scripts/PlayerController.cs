@@ -6,6 +6,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float moveSpeed = 8f;
     [SerializeField] private float maxEnergy = 100f;
     [SerializeField] private float energyLossPerSecond = 3f;
+    [SerializeField] private float lossGrowth = 0.03f;
     [SerializeField] private int basketSize = 6;
 
     private float energy;
@@ -88,6 +89,7 @@ public class PlayerController : MonoBehaviour
 
         controller.Move(direction * moveSpeed * Time.deltaTime);
 
+        energyLossPerSecond += lossGrowth * Time.deltaTime;
         Energy -= energyLossPerSecond * Time.deltaTime;
     }
 }

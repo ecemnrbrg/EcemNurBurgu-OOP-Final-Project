@@ -4,6 +4,7 @@ public class FruitPickup : FieldItem
 {
     [SerializeField] private string fruitName = "Apple";
     [SerializeField] private int points = 10;
+    [SerializeField] private float regrowTime = 8f;
 
     private Collectible fruit;
 
@@ -21,6 +22,13 @@ public class FruitPickup : FieldItem
 
         base.Apply(player);
         player.Basket.Add(fruit);
+        gameObject.SetActive(false);
+        Invoke(nameof(Regrow), regrowTime);
+    }
+
+    private void Regrow()
+    {
+        gameObject.SetActive(true);
     }
 
     public override string GetDescription()
