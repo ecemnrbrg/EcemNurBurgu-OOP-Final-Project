@@ -87,7 +87,7 @@ public class PlayerController : MonoBehaviour
         if (Keyboard.current.aKey.isPressed) { direction.x = -1f; }
         if (Keyboard.current.dKey.isPressed) { direction.x = 1f; }
 
-        controller.Move(direction * moveSpeed * Time.deltaTime);
+        controller.Move(direction.normalized * moveSpeed * Time.deltaTime);
 
         energyLossPerSecond += lossGrowth * Time.deltaTime;
         Energy -= energyLossPerSecond * Time.deltaTime;
