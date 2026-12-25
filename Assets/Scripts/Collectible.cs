@@ -1,4 +1,4 @@
-public class Collectible
+public class Collectible : IDescribable
 {
     private string name;
     private int points;
@@ -17,5 +17,10 @@ public class Collectible
     public int Points
     {
         get { return points; }
+    }
+
+    public string GetDescription()
+    {
+        return $"{name} ({points} points)";
     }
 }
