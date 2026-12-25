@@ -1,45 +1,46 @@
 using UnityEngine;
+using UnityEngine.UI;
 
-public class GameUI : ScreenUI
+public class GameUI : MonoBehaviour
 {
     [SerializeField] private PlayerController player;
     [SerializeField] private DeliveryPoint market;
-    [SerializeField] private Color barBackColor = new Color(0.96f, 0.87f, 0.91f);
+    [SerializeField] private Slider energyBar;
+    [SerializeField] private Text scoreText;
+    [SerializeField] private Text orderText;
+    [SerializeField] private Text bonusText;
+    [SerializeField] private Image orderIcon;
+    [SerializeField] private Sprite[] fruitIcons;
+    [SerializeField] private Text basketText;
+    [SerializeField] private GameObject basketBubble;
+    [SerializeField] private GameObject fullBubble;
 
-    protected override void DrawScreen(float width)
+    private void Update()
     {
-        if (Time.timeScale == 0f)
-        {
-            return;
-        }
-
-        float energyPercent = player.Energy / player.MaxEnergy;
-
-        DrawPill(new Rect(20, 16, 230, 42), $"Order: {market.CurrentOrder.GetDescription()}", panelColor);
-        DrawPill(new Rect(width - 270, 16, 150, 42), $"Score: {player.Score}", panelColor);
-
-        DrawBox(new Rect(width / 2 - 170, 16, 340, 42), panelColor);
-        DrawBox(new Rect(width / 2 - 160, 25, 320, 24), barBackColor);
-        DrawBox(new Rect(width / 2 - 160, 25, 320 * energyPercent, 24), barColor);
-        DrawText(new Rect(width / 2 - 160, 25, 320, 24), $"Energy: {Mathf.CeilToInt(player.Energy)}", 18);
-
-        DrawPill(new Rect(width / 2 - 85, 672, 170, 34), "SPACE: magnet", panelColor);
-        DrawBasketBubble();
+        energyBar.value = player.Energy / player.MaxEnergy;
+        scoreText.text = $"{player.Score}";
+        ShowOrder(market.CurrentOrder);
+        ShowBasket(player.Basket);
     }
 
-    private void DrawBasketBubble()
+    private void ShowOrder(Order order)
     {
-        Vector3 point = Camera.main.WorldToScreenPoint(player.transform.position + Vector3.up * 1.5f);
-        float x = point.x / scale;
-        float y = (Screen.height - point.y) / scale;
+        orderText.text = $"{order.Delivered} / {order.Amount}";
+        bonusText.text = $"+{order.Bonus}";
 
-        if (player.Basket.IsFull)
+        foreach (Sprite icon in fruitIcons)
         {
-            DrawPill(new Rect(x - 95, y - 40, 190, 34), "Full! Go to market", barColor);
+            if (icon.name == order.FruitName)
+            {
+                orderIcon.sprite = icon;
+            }
         }
-        else
-        {
-            DrawPill(new Rect(x - 36, y - 40, 72, 34), player.Basket.GetDescription(), panelColor);
-        }
+    }
+
+    private void ShowBasket(FruitBasket basket)
+    {
+        basketText.text = basket.GetDescription();
+        basketBubble.SetActive(!basket.IsFull);
+        fullBubble.SetActive(basket.IsFull);
     }
 }

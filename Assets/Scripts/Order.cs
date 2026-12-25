@@ -16,6 +16,11 @@ public class Order : IDescribable
         get { return fruitName; }
     }
 
+    public int Amount
+    {
+        get { return amount; }
+    }
+
     public int Bonus
     {
         get { return amount * 20; }
