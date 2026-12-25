@@ -9,7 +9,7 @@ Fruit Rush is a small top-down 3D farm game made only with basic shapes. You mov
 
 ## How to play
 
-Open `Assets/Scenes/Game.unity` and press **Play**. Move with **W A S D**, use the magnet with **SPACE**, open the menu with **ESC** or the Menu button.
+Open `Assets/Scenes/Game.unity` and press **Play**. Click **Start**, move with **W A S D**, use the magnet with **SPACE**, open the menu with **ESC** or the pause button.
 
 ## OOP map
 
@@ -26,6 +26,10 @@ Open `Assets/Scenes/Game.unity` and press **Play**. Move with **W A S D**, use t
 | 3 | 4 child classes | `FruitPickup.cs` → `FruitPickup`, `Obstacle.cs` → `Obstacle`, `Mushroom.cs` → `Mushroom`, `DeliveryPoint.cs` → `DeliveryPoint` | inheritance, child class |
 | 4 | Virtual / override method | `FieldItem.Apply()` is `virtual`; every child `override`s it and calls `base.Apply()` | polymorphism, virtual, override, base |
 | 4 | Called through an array of the base type | `Magnet.cs` → `FieldItem[] items`; `foreach` calls `item.Apply(player)` on every item near the farmer | polymorphism through an array |
-| 5 | Abstract base class with an abstract method | `FieldItem` is `abstract`; `public abstract string GetDescription()` must be written in every child. `ScreenUI` is `abstract` too: `DrawScreen(float width)` is written in `GameUI` and `GameMenu` | abstract class, abstract method |
+| 5 | Abstract base class with an abstract method | `FieldItem` is `abstract`; `public abstract string GetDescription()` must be written in every child | abstract class, abstract method |
 | 5 | Interface used in at least 2 classes | `IDescribable.cs` → used by `Collectible`, `FruitBasket`, `Order` and `FieldItem` (so also by its children) | interface |
-| 6 | At least 6 classes, no class does everything | 14 classes + 1 interface: `PlayerController` (movement, energy, score), `WalkAnimation` (legs and arms), `FruitBasket` (the carried fruits), `ScreenUI` (shared drawing code), `GameUI` (energy, score, order), `GameMenu` (start, pause and game over screens), `Order` (what the market wants), `Magnet` (the magnet), `FieldItem`, `FruitPickup`, `Obstacle`, `Mushroom`, `DeliveryPoint`, `Collectible` | one job for each class |
+| 6 | At least 6 classes, no class does everything | 14 classes + 1 interface: `PlayerController` (movement, energy, score), `WalkAnimation` (legs and arms), `FruitBasket` (the carried fruits), `GameUI` (energy bar, score, order card, basket bubble), `GameMenu` (start, pause and game over screens), `PulseEffect` (small UI animation), `Order` (what the market wants), `Magnet` (the magnet), `FieldItem`, `FruitPickup`, `Obstacle`, `Mushroom`, `DeliveryPoint`, `Collectible` | one job for each class |
+
+## Credits
+
+- Font: Fredoka (SIL Open Font License, see `Assets/UI/Fredoka_OFL.txt`)
