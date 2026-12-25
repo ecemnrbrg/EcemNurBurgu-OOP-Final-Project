@@ -5,7 +5,7 @@
 
 ## The game
 
-Fruit Rush is a small top-down 3D farm game made only with basic shapes. You move a little farmer with **W A S D**. Pick apples and oranges from the trees and grapes from the vines. The basket holds 6 fruits, so carry them to the market stall (the pink mat): there you get points and energy for every fruit. The market always has an order (for example 3 oranges). The bar on the order card fills when you pick the right fruit; bring the fruits to the market to finish the order and get bonus points and energy. Picked fruits grow back after a few seconds.
+Fruit Rush is a small top-down 3D farm game. The farm is made with basic shapes and the farmer is a 3D model made in Blender (`Assets/Models/Ciftci.fbx`). You move the farmer with **W A S D**. Pick apples and oranges from the trees and grapes from the vines. The basket holds 6 fruits, so carry them to the market stall (the pink mat): there you get points and energy for every fruit. The market always has an order (for example 3 oranges). The bar on the order card fills when you pick the right fruit; bring the fruits to the market to finish the order and get bonus points and energy. Picked fruits grow back after a few seconds.
 
 The game has **3 levels**: finish 2 orders in level 1, 3 orders in level 2 and 4 orders in level 3. After level 1 and level 2 you choose **one upgrade**: faster boots, a bigger basket or more energy. After level 3 you see the **Coming soon** screen, because the next levels are not ready yet.
 
