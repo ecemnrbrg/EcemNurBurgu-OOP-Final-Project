@@ -34,6 +34,13 @@ Open `Assets/Scenes/Game.unity` and press **Play**. Click **Start**, move with *
 | 5 | Interface used in at least 2 classes | `IDescribable.cs` → used by `Collectible`, `FruitBasket`, `Order`, `LevelManager` and `FieldItem` (so also by its children) | interface |
 | 6 | At least 6 classes, no class does everything | 15 classes + 1 interface: `PlayerController` (movement, energy, score, upgrades), `WalkAnimation` (legs and arms), `FruitBasket` (the carried fruits), `LevelManager` (which level it is and how many orders it needs), `GameUI` (energy bar, score, order card, basket bubble), `GameMenu` (opens and closes the screens), `PulseEffect` (small UI animation), `Order` (what the market wants), `Magnet` (the magnet), `FieldItem`, `FruitPickup`, `Obstacle`, `Mushroom`, `DeliveryPoint`, `Collectible` | one job for each class |
 
+## AI usage
+
+I used an AI tool, **Claude** (by Anthropic), in this project.
+
+- **Visuals and assets:** the visuals and assets of the game were made by Claude (the font is listed in Credits).
+- **Code:** the code was written together with Claude; I got help from it while making the scripts.
+
 ## Credits
 
 - Font: Fredoka (SIL Open Font License, see `Assets/UI/Fredoka_OFL.txt`)
