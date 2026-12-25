@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    [SerializeField] private float moveSpeed = 6f;
+    [SerializeField] private float moveSpeed = 8f;
     [SerializeField] private float maxEnergy = 100f;
     [SerializeField] private float energyLossPerSecond = 3f;
     [SerializeField] private int basketSize = 6;
