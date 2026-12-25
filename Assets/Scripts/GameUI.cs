@@ -29,6 +29,11 @@ public class GameUI : MonoBehaviour
         {
             DrawResult("Game over!");
         }
+        else if (player.Basket.IsFull)
+        {
+            DrawBox(new Rect(20, 264, 340, 52), barColor);
+            DrawText(new Rect(40, 272, 300, 36), "Basket full! Go to market");
+        }
     }
 
     private void DrawResult(string title)

@@ -5,7 +5,7 @@
 
 ## The game
 
-Fruit Rush is a small top-down 3D farm game made only with basic shapes. You move a little farmer with **W A S D**. Pick apples and oranges from the trees and grapes from the vines. The basket holds 4 fruits, so carry them to the market stall (the pink mat): there you get points and energy for every fruit. The energy goes down every second, rocks take energy and mushrooms take half of it. Press **SPACE** to use the magnet: it works on everything near you – the fruits, but also the rocks and the mushrooms! Deliver all 12 fruits before the energy is 0 to win.
+Fruit Rush is a small top-down 3D farm game made only with basic shapes. You move a little farmer with **W A S D**. Pick apples and oranges from the trees and grapes from the vines. The basket holds 6 fruits, so carry them to the market stall (the pink mat): there you get points and energy for every fruit. The energy goes down every second, rocks take energy and mushrooms take half of it. Press **SPACE** to use the magnet: it works on everything near you – the fruits, but also the rocks and the mushrooms! Deliver all 12 fruits before the energy is 0 to win.
 
 ## How to play
 

@@ -413,7 +413,7 @@ MonoBehaviour:
   moveSpeed: 6
   maxEnergy: 100
   energyLossPerSecond: 3
-  basketSize: 4
+  basketSize: 6
 --- !u!114 &1125
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15024,8 +15024,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: -0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15549,8 +15549,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: 0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1692
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16074,8 +16074,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: 0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16599,8 +16599,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: 0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1740
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17124,8 +17124,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: -0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17649,8 +17649,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: 0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1788
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18174,8 +18174,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: -0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18699,8 +18699,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: -1.04166667, z: 0}
+  m_Size: {x: 2.01388889, y: 3.4, z: 4.02777778}
+  m_Center: {x: 0.08333333, y: -1.04166667, z: 1.18055556}
 --- !u!114 &1836
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19229,8 +19229,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.43055556, y: 3.4, z: 2.63888889}
+  m_Center: {x: 0.02777778, y: 0, z: 0.41666667}
 --- !u!114 &1860
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20209,8 +20209,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.43055556, y: 3.4, z: 2.63888889}
+  m_Center: {x: 0.02777778, y: 0, z: 0.41666667}
 --- !u!114 &1904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21189,8 +21189,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.43055556, y: 3.4, z: 2.63888889}
+  m_Center: {x: -0.02777778, y: 0, z: 0.41666667}
 --- !u!114 &1948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22169,8 +22169,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1, y: 3.4, z: 1.1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.43055556, y: 3.4, z: 2.63888889}
+  m_Center: {x: 0.02777778, y: 0, z: 0.41666667}
 --- !u!114 &1992
 MonoBehaviour:
   m_ObjectHideFlags: 0

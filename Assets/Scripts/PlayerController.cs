@@ -6,7 +6,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float moveSpeed = 6f;
     [SerializeField] private float maxEnergy = 100f;
     [SerializeField] private float energyLossPerSecond = 3f;
-    [SerializeField] private int basketSize = 4;
+    [SerializeField] private int basketSize = 6;
 
     private float energy;
     private int score;
