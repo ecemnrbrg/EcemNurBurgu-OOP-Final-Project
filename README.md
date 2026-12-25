@@ -36,9 +36,10 @@ Open `Assets/Scenes/Game.unity` and press **Play**. Click **Start**, move with *
 
 ## AI usage
 
-I used an AI tool, **Claude** (by Anthropic), in this project.
+I used two AI tools in this project: **Claude** (by Anthropic) and **ChatGPT** (by OpenAI).
 
-- **Visuals and assets:** the visuals and assets of the game were made by Claude (the font is listed in Credits).
+- **Farmer model:** the 3D farmer (`Assets/Models/Ciftci.fbx`) was made with ChatGPT.
+- **Other visuals and assets:** all the other visuals and assets of the game were made by Claude (the font is listed in Credits).
 - **Code:** the code was written together with Claude; I got help from it while making the scripts.
 
 ## Credits
