@@ -49,6 +49,6 @@ public class FruitBasket : IDescribable
 
     public string GetDescription()
     {
-        return $"Basket: {fruits.Count} / {capacity}";
+        return $"{fruits.Count} / {capacity}";
     }
 }
